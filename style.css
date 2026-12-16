@@ -542,3 +542,50 @@ footer p {
     align-items: flex-start;
   }
 }
+
+/* Updated navigation bar */
+
+.navbar nav a {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.nav-socials {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-socials a {
+  color: #172B45;
+  font-size: 19px;
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-socials a:hover {
+  color: #3976B8;
+  transform: translateY(-3px);
+}
+
+/* Slightly larger navigation text */
+.navbar .logo {
+  font-size: 23px;
+}
+
+/* Responsive navigation */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .navbar nav {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .nav-socials {
+    gap: 16px;
+  }
+}
