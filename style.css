@@ -298,6 +298,15 @@ a {
   left: -10px;
   animation: float 6s ease-in-out infinite reverse;
 }
+/* Smooth continuous hero floating animations */
+
+.circle-one,
+.card-top,
+.card-bottom {
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
 
 /* =================================
    INTRODUCTION STRIP
