@@ -465,31 +465,37 @@ a {
   line-height: 1.9;
   color: #4B5563;
 }
-
 /* =================================
-   SALES & ANALYTICS STACK
+   INLINE ABOUT TOOLKIT
 ================================= */
+
 .stack-section {
-  margin-top: 30px;
-  padding: 22px 26px;
-  background: #E5EEFF;
-  border-radius: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 22px;
+  margin-top: 18px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  display: block;
+  width: 100%;
 }
 
 .stack-heading {
   margin-bottom: 0;
-  flex-shrink: 0;
+}
+
+.stack-section > .section-label {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--grey);
 }
 
 .stack-pills {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: flex-start;
   gap: 10px;
 }
 
@@ -497,22 +503,40 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 9px 17px;
-  border: 1px solid #C4D7EF;
+  padding: 10px 18px;
+  border: 1px solid #D8E2ED;
   border-radius: 50px;
-  background: #F8FAFC;
-  color: #172B45;
-  font-size: 13px;
+  background: #FFFFFF;
+  color: var(--charcoal);
+  font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
-  transition: all 0.25s ease;
+  transition: background 0.25s ease,
+              color 0.25s ease,
+              border-color 0.25s ease,
+              transform 0.25s ease;
 }
 
 .stack-pill:hover {
-  background: #172B45;
+  background: var(--navy);
   color: #FFFFFF;
-  border-color: #172B45;
+  border-color: var(--navy);
   transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+  .stack-section {
+    margin-top: 15px;
+  }
+
+  .stack-pills {
+    gap: 8px;
+  }
+
+  .stack-pill {
+    font-size: 12px;
+    padding: 8px 13px;
+  }
 }
 
 /* Responsive toolkit */
