@@ -3,18 +3,15 @@
    SHRIYA SHAH — PORTFOLIO INTERACTIONS
 ================================= */
 
-// Wait until the page is ready
 document.addEventListener("DOMContentLoaded", () => {
 
   // 1. SCROLL REVEAL ANIMATIONS
+  // Hero elements are excluded because they have
+  // their own CSS animations.
 
   const revealElements = document.querySelectorAll(
-    ".content-section, .intro-strip, .hero-content, .hero-visual"
+    ".content-section, .intro-strip, .about-section"
   );
-
-  revealElements.forEach((element) => {
-    element.classList.add("reveal");
-  });
 
   const revealObserver = new IntersectionObserver(
     (entries, observer) => {
@@ -31,6 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
   );
 
   revealElements.forEach((element) => {
+    element.classList.add("reveal");
     revealObserver.observe(element);
   });
 
@@ -83,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
     } else {
       backToTop.classList.remove("show");
     }
-  });
+  }, { passive: true });
 
   backToTop.addEventListener("click", () => {
     window.scrollTo({
@@ -120,3 +118,4 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
+
